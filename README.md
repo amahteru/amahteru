@@ -3,9 +3,10 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,figma&theme=dark" height="40" alt="python, javascript, html, css, figma" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,git,docker&theme=dark" height="40" alt="html, css, javascript, python, git, docker" />
 </p>
 
 <p align="center">
-  <sub><a href="https://github.com/amahteru">github</a></sub>
+  <img src="https://komarev.com/ghpvc/?username=amahteru&style=flat-square&color=ff4fa3&label=profile+views" alt="profile views" />
+  <img src="https://img.shields.io/github/followers/amahteru?style=flat-square&label=followers&labelColor=0b0b12&color=4fc3ff" alt="followers" />
 </p>
