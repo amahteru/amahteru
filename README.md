@@ -8,5 +8,5 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=amahteru&style=flat-square&color=ff4fa3&label=profile+views" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/amahteru?style=flat-square&label=followers&labelColor=0b0b12&color=4fc3ff" alt="followers" />
+  <img src="https://img.shields.io/github/followers/amahteru?style=flat-square&label=followers&color=4fc3ff" alt="followers" />
 </p>
